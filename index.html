@@ -3,91 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1120">
   <title>YUDHA DARMAWAN · Full-Stack &amp; IoT Developer</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="assets/YU4HA.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 <body>
 
-<div class="page">
-
-  <!-- ============ SIDEBAR ============ -->
-  <aside class="sidebar">
-    <div class="sidebar-top">
-      <div class="id-chip">
-        <img src="assets/YU4HA.png" alt="Yudha Darmawan">
-      </div>
-      <div class="side-id-text">
-        <h1 class="side-name">Yudha Darmawan</h1>
-        <p class="side-role">Junior Full-Stack &amp; IoT Developer</p>
-      </div>
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Yudha Darmawan</span>
+      </a>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#summary">Summary</a>
+        <a href="#education">Education</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#soft">Personal Skills</a>
+        <a href="#work">Work Log</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certificates</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="status-chip">
-      <span class="status-dot"></span> Open for junior developer roles
-    </div>
+  <main class="wrap" id="top">
 
-    <div class="side-contacts">
-      <a href="tel:085792062067" class="contact-row">
-        <i class="fa-brands fa-whatsapp"></i><span>085792062067</span>
-      </a>
-      <a href="mailto:yudhdarma04@gmail.com" class="contact-row">
-        <i class="fas fa-envelope"></i><span>yudhdarma04@gmail.com</span>
-      </a>
-      <a href="#" class="contact-row">
-        <i class="fas fa-map-marker-alt"></i><span>Bekasi, 17530</span>
-      </a>
-      <a href="https://github.com/Yu4ha" class="contact-row" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-github-alt"></i><span>github.com/Yu4ha</span>
-      </a>
-      <a href="https://www.linkedin.com/in/yudha-darmawan-176a01437" class="contact-row" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-linkedin"></i><span>linkedin.com/in/yudha-darmawan</span>
-      </a>
-    </div>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="hero-id">
+          <img src="assets/YU4HA.png" alt="Yudha Darmawan" class="avatar">
+          <div class="status-chip">
+            <span class="status-dot"></span> Open for junior developer roles
+          </div>
+        </div>
 
-    <nav class="side-nav">
-      <a href="#summary"><span>01</span>Summary</a>
-      <a href="#education"><span>02</span>Education</a>
-      <a href="#stack"><span>03</span>Tech Stack</a>
-      <a href="#soft"><span>04</span>Personal Skills</a>
-      <a href="#work"><span>05</span>Work Log</a>
-      <a href="#projects"><span>06</span>Projects</a>
-      <a href="#certs"><span>07</span>Certificates</a>
-    </nav>
+        <h1 class="hero-name">Yudha Darmawan</h1>
+        <p class="hero-role">Junior Full-Stack &amp; IoT Developer</p>
+        <p class="hero-pitch">I like solving real problems with code from the hardware, through the system, down to the database.</p>
 
-    <div class="side-foot">
-      <i class="fas fa-code-branch"></i> rev. 2026.09
-    </div>
-  </aside>
+        <ul class="hero-tags">
+          <li>Final-year CS</li>
+          <li>Full-stack crafter</li>
+          <li>IoT tinkerer</li>
+          <li>IT fixer</li>
+        </ul>
 
-  <!-- ============ MAIN ============ -->
-  <main class="content">
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="mailto:yudhdarma04@gmail.com" class="btn btn-ghost">Get in touch</a>
+        </div>
 
-    <!-- HERO -->
-    <header class="hero">
-      <ul class="hero-tags">
-        <li>Final-year CS</li>
-        <li>Full-stack crafter</li>
-        <li>IoT tinkerer</li>
-        <li>IT fixer</li>
-      </ul>
-      <p class="hero-pitch">I like solving real problems with code from the hardware, through the system, down to the database.</p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">View projects</a>
-        <a href="mailto:yudhdarma04@gmail.com" class="btn btn-ghost">Get in touch</a>
+        <div class="contacts">
+          <a href="tel:085792062067" class="contact-row"><i class="fa-brands fa-whatsapp"></i><span>085792062067</span></a>
+          <a href="mailto:yudhdarma04@gmail.com" class="contact-row"><i class="fas fa-envelope"></i><span>yudhdarma04@gmail.com</span></a>
+          <a href="#" class="contact-row"><i class="fas fa-map-marker-alt"></i><span>Bekasi, 17530</span></a>
+          <a href="https://github.com/Yu4ha" class="contact-row" target="_blank" rel="noopener noreferrer"><i class="fab fa-github-alt"></i><span>github.com/Yu4ha</span></a>
+          <a href="https://www.linkedin.com/in/yudha-darmawan-176a01437" class="contact-row" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i><span>linkedin.com/in/yudha-darmawan</span></a>
+        </div>
       </div>
-    </header>
 
-    <!-- 01 SUMMARY -->
-    <section class="panel" id="summary">
-      <div class="panel-head">
-        <span class="panel-index">01</span>
-        <h3>Professional Summary</h3>
+      <!-- Terminal -->
+      <div class="terminal" aria-label="Profile as a Node.js object">
+        <div class="win-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="win-title">profile.js &mdash; node</span>
+        </div>
+        <pre class="term-body"><code><span class="t-line" style="--i:0"><span class="c-green">yudha@portfolio</span> <span class="c-blue">~</span> $ node profile.js</span>
+<span class="t-line" style="--i:1"><span class="c-mute">{</span></span>
+<span class="t-line" style="--i:2">  <span class="c-blue">name</span>: <span class="c-green">'Yudha Darmawan'</span>,</span>
+<span class="t-line" style="--i:3">  <span class="c-blue">role</span>: <span class="c-green">'Junior Full-Stack &amp; IoT Developer'</span>,</span>
+<span class="t-line" style="--i:4">  <span class="c-blue">location</span>: <span class="c-green">'Bekasi, Indonesia'</span>,</span>
+<span class="t-line" style="--i:5">  <span class="c-blue">education</span>: <span class="c-green">'Informatics Engineering'</span>,</span>
+<span class="t-line" style="--i:6">  <span class="c-blue">gpa</span>: <span class="c-white">3.6</span>,</span>
+<span class="t-line" style="--i:7">  <span class="c-blue">stack</span>: [<span class="c-green">'TypeScript'</span>, <span class="c-green">'JavaScript'</span>, <span class="c-green">'Rust'</span>,</span>
+<span class="t-line" style="--i:8">          <span class="c-green">'PostgreSQL'</span>, <span class="c-green">'SQLite'</span>],</span>
+<span class="t-line" style="--i:9">  <span class="c-blue">builds</span>: [<span class="c-green">'web'</span>, <span class="c-green">'iot'</span>, <span class="c-green">'desktop'</span>, <span class="c-green">'mobile'</span>],</span>
+<span class="t-line" style="--i:10">  <span class="c-blue">openToWork</span>: <span class="c-white">true</span></span>
+<span class="t-line" style="--i:11"><span class="c-mute">}</span></span>
+<span class="t-line" style="--i:12"><span class="c-green">yudha@portfolio</span> <span class="c-blue">~</span> $ <span class="cursor"></span></span></code></pre>
       </div>
+    </section>
+
+    <!-- ============ SUMMARY ============ -->
+    <section class="section" id="summary">
+      <div class="section-head"><h2>Professional Summary</h2></div>
       <p class="summary-text">
         Final-year Computer Science student with hands-on experience across full-stack web and IoT development.
         Delivered 3 production-ready systems spanning desktop, web, and embedded/IoT applications using JavaScript,
@@ -98,12 +107,9 @@
       </p>
     </section>
 
-    <!-- 02 EDUCATION -->
-    <section class="panel" id="education">
-      <div class="panel-head">
-        <span class="panel-index">02</span>
-        <h3>Education</h3>
-      </div>
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="section-head"><h2>Education</h2></div>
 
       <div class="record">
         <div class="record-head">
@@ -123,12 +129,9 @@
       </div>
     </section>
 
-    <!-- 03 TECH STACK -->
-    <section class="panel" id="stack">
-      <div class="panel-head">
-        <span class="panel-index">03</span>
-        <h3>Tech Stack</h3>
-      </div>
+    <!-- ============ TECH STACK ============ -->
+    <section class="section" id="stack">
+      <div class="section-head"><h2>Tech Stack</h2></div>
 
       <div class="tech-icon-grid">
         <div class="tech-icon-card"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
@@ -144,7 +147,6 @@
         <div class="tech-icon-card"><i class="devicon-linux-plain"></i><span>Linux</span></div>
         <div class="tech-icon-card"><i class="devicon-windows8-original colored"></i><span>Windows</span></div>
 
-        <!-- skill cards, same visual family as tools above -->
         <div class="tech-icon-card skill-card"><i class="fas fa-layer-group"></i><span>Full-Stack Web Dev</span></div>
         <div class="tech-icon-card skill-card"><i class="fas fa-plug"></i><span>REST API</span></div>
         <div class="tech-icon-card skill-card"><i class="fas fa-desktop"></i><span>Desktop App Dev</span></div>
@@ -154,12 +156,9 @@
       </div>
     </section>
 
-    <!-- 04 PERSONAL SKILLS -->
-    <section class="panel" id="soft">
-      <div class="panel-head">
-        <span class="panel-index">04</span>
-        <h3>Personal Skills</h3>
-      </div>
+    <!-- ============ PERSONAL SKILLS ============ -->
+    <section class="section" id="soft">
+      <div class="section-head"><h2>Personal Skills</h2></div>
 
       <ul class="chip-list">
         <li><i class="fas fa-bolt"></i>Fast Learner</li>
@@ -171,12 +170,9 @@
       </ul>
     </section>
 
-    <!-- 05 WORK LOG -->
-    <section class="panel" id="work">
-      <div class="panel-head">
-        <span class="panel-index">05</span>
-        <h3>Work Log</h3>
-      </div>
+    <!-- ============ WORK LOG ============ -->
+    <section class="section" id="work">
+      <div class="section-head"><h2>Work Log</h2></div>
 
       <div class="record">
         <div class="record-head">
@@ -193,26 +189,29 @@
       </div>
     </section>
 
-    <!-- 06 PROJECTS -->
-    <section class="panel" id="projects">
-      <div class="panel-head">
-        <span class="panel-index">06</span>
-        <h3>Projects</h3>
-      </div>
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section-head"><h2>Projects</h2></div>
       <p class="section-intro">Featured builds: hardware, web, and AI, end to end</p>
 
       <!-- Project 1 -->
       <article class="project-card">
-        <div class="project-media">
+        <figure class="project-media">
+          <div class="win-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="win-title">smartmapping</span>
+          </div>
           <img src="assets/smartmapping-dashboard.png" alt="Student grade recap dashboard with rankings and AI assistant">
-          <div class="project-media-caption">Home dashboard - student rankings &amp; class/semester filters</div>
-        </div>
+          <figcaption class="project-media-caption">Home dashboard - student rankings &amp; class/semester filters</figcaption>
+        </figure>
         <div class="project-body">
           <div class="project-head">
-            <span class="project-title">📊 Student Grade &amp; Graduation Recap Application <span class="ai-chip">+ AI ASSISTANT</span></span>
+            <h3 class="project-title">📊 Student Grade &amp; Graduation Recap Application <span class="ai-chip">+ AI ASSISTANT</span></h3>
             <span class="record-date">November 2025 &ndash; December 2025</span>
           </div>
-          <div class="record-sub">Languages: TypeScript, Rust &nbsp;|&nbsp; Database: PostgreSQL</div>
+          <div class="stack-line">
+            <span class="stack-chip lang">TypeScript</span><span class="stack-chip lang">Rust</span><span class="stack-chip db">PostgreSQL</span>
+          </div>
           <ul class="record-list">
             <li>Web dashboard for teachers: manage student data, subjects, academic grades, psychomotor grades, attitude assessments, and daily attendance</li>
             <li>Class rankings, per-subject mastery status, grade promotion, and graduation are calculated automatically</li>
@@ -224,16 +223,22 @@
 
       <!-- Project 2 -->
       <article class="project-card reverse">
-        <div class="project-media">
+        <figure class="project-media">
+          <div class="win-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="win-title">sakia</span>
+          </div>
           <img src="assets/sakia.png" alt="Digital KMS device panel showing infant data and QR code">
-          <div class="project-media-caption">Device Panel - real-time infant data &amp; QR code to the KIA Digital app</div>
-        </div>
+          <figcaption class="project-media-caption">Device Panel - real-time infant data &amp; QR code to the KIA Digital app</figcaption>
+        </figure>
         <div class="project-body">
           <div class="project-head">
-            <span class="project-title">👶 SAKIA | Digital KMS System (IoT Baby Scale)</span>
+            <h3 class="project-title">👶 SAKIA | Digital KMS System (IoT Baby Scale)</h3>
             <span class="record-date">May 2026 &ndash; July 2026</span>
           </div>
-          <div class="record-sub">Languages: TypeScript, JavaScript (firmware) &nbsp;|&nbsp; Database: PostgreSQL</div>
+          <div class="stack-line">
+            <span class="stack-chip lang">TypeScript</span><span class="stack-chip lang">JavaScript (firmware)</span><span class="stack-chip db">PostgreSQL</span>
+          </div>
           <ul class="record-list">
             <li>Smart scale for posyandu: measures the weight and height of infants/toddlers and sends the data to the system in real time</li>
             <li>Infant nutritional status is calculated automatically on the server as soon as measurement data arrives</li>
@@ -245,16 +250,22 @@
 
       <!-- Project 3 -->
       <article class="project-card">
-        <div class="project-media">
+        <figure class="project-media">
+          <div class="win-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="win-title">rfid-attendance</span>
+          </div>
           <img src="assets/rfid.png" alt="RFID attendance table in the desktop application">
-          <div class="project-media-caption">Attendance Table - search student records by student ID (NIM)</div>
-        </div>
+          <figcaption class="project-media-caption">Attendance Table - search student records by student ID (NIM)</figcaption>
+        </figure>
         <div class="project-body">
           <div class="project-head">
-            <span class="project-title">🏷️ RFID-Based Attendance Application</span>
+            <h3 class="project-title">🏷️ RFID-Based Attendance Application</h3>
             <span class="record-date">September 2024 &ndash; October 2024</span>
           </div>
-          <div class="record-sub">Languages: JavaScript &nbsp;|&nbsp; Database: SQLite</div>
+          <div class="stack-line">
+            <span class="stack-chip lang">JavaScript</span><span class="stack-chip db">SQLite</span>
+          </div>
           <ul class="record-list">
             <li>Desktop application that automatically records student attendance via RFID cards</li>
             <li>Cards tapped on the reader are instantly logged as check-in/check-out times with no manual input</li>
@@ -266,16 +277,22 @@
 
       <!-- Project 4 -->
       <article class="project-card reverse">
-        <div class="project-media">
+        <figure class="project-media">
+          <div class="win-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="win-title">pangkalan-gas</span>
+          </div>
           <img src="assets/image.png" alt="Landing page of the LPG Base Information System">
-          <div class="project-media-caption">Landing page - Pangkalan Suparman, LPG stock &amp; transaction management</div>
-        </div>
+          <figcaption class="project-media-caption">Landing page - Pangkalan Suparman, LPG stock &amp; transaction management</figcaption>
+        </figure>
         <div class="project-body">
           <div class="project-head">
-            <span class="project-title">🛢️ LPG Base Information System (POS &amp; Stock)</span>
+            <h3 class="project-title">🛢️ LPG Base Information System (POS &amp; Stock)</h3>
             <span class="record-date">June 2026 &ndash; August 2026</span>
           </div>
-          <div class="record-sub">Languages: PHP (Laravel), JavaScript/React (Inertia) &nbsp;|&nbsp; Database: PostgreSQL</div>
+          <div class="stack-line">
+            <span class="stack-chip lang">PHP (Laravel)</span><span class="stack-chip lang">JavaScript/React (Inertia)</span><span class="stack-chip db">PostgreSQL</span>
+          </div>
           <ul class="record-list">
             <li>Real-time stock dashboard (full/empty cylinders) with sales charts and automatic alerts when stock runs low or out</li>
             <li>Role-based access: admins manage prices &amp; profit reports, cashiers only handle daily transactions</li>
@@ -292,21 +309,18 @@
       </a>
     </section>
 
-    <!-- 07 CERTIFICATES -->
-    <section class="panel" id="certs">
-      <div class="panel-head">
-        <span class="panel-index">07</span>
-        <h3>Competency Certificates</h3>
-      </div>
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section" id="certs">
+      <div class="section-head"><h2>Competency Certificates</h2></div>
 
       <div class="gallery">
         <figure class="gallery-item">
           <img src="Screenshot_20260611_102051.png" alt="Certificate: Practical AI for Productivity">
-          <figcaption>Practical AI for Productivity - by dicodin<span style="background-color: black; color: white;">g</span></figcaption>
+          <figcaption>Practical AI for Productivity - by dicoding</figcaption>
         </figure>
         <figure class="gallery-item">
           <img src="Screenshot_20260611_102150.png" alt="Certificate: Learn Web Programming Basics">
-          <figcaption>Learn Web Programming Basics - by dicodin<span style="background-color: black; color: white;">g</span></figcaption>
+          <figcaption>Learn Web Programming Basics - by dicoding</figcaption>
         </figure>
       </div>
 
@@ -321,7 +335,5 @@
     </footer>
 
   </main>
-</div>
-
 </body>
 </html>
