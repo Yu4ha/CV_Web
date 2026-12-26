@@ -645,3 +645,152 @@ h1, h2, h3, p, figure { margin: 0; }
   .cursor { animation: none; }
   .btn, .tech-icon-card { transition: none; }
 }
+
+/* ==========================================================
+   PROGRESS SECTION/NEWS
+   ========================================================== */
+
+.project-empty {
+  padding: 30px;
+  border: 1px solid #263650;
+  border-radius: 20px;
+  background: #111a2d;
+}
+
+.empty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #7186a5;
+}
+
+.empty-header h3 {
+  margin: 7px 0 0;
+  font-size: 23px;
+  color: #edf2ff;
+}
+
+.archive-status {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #8da4bd;
+  border: 1px solid #30435d;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #6ee7b7;
+}
+
+.terminal {
+  overflow: hidden;
+  border: 1px solid #263650;
+  border-radius: 12px;
+  background: #0a1020;
+}
+
+.terminal-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 16px;
+  background: #18243a;
+  color: #8295b2;
+  font: 12px monospace;
+}
+
+.terminal-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.terminal-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #64748b;
+}
+
+.terminal-content {
+  padding: 20px;
+  font: 13px/1.8 monospace;
+}
+
+.terminal-content p {
+  margin: 0 0 8px;
+}
+
+.prompt {
+  color: #67e8f9;
+}
+
+.terminal-muted {
+  color: #718096;
+}
+
+.terminal-message {
+  color: #cbd5e1;
+}
+
+.cursor {
+  display: inline-block;
+  width: 7px;
+  height: 14px;
+  margin-left: 4px;
+  vertical-align: middle;
+  background: #67e8f9;
+  animation: blink 1s steps(2) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.empty-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 18px;
+  font: 10px monospace;
+  letter-spacing: 1px;
+  color: #7186a5;
+}
+
+.empty-footer strong {
+  color: #a5b4fc;
+}
+
+.developer-signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #263650;
+  color: #8295b2;
+  font-size: 12px;
+  letter-spacing: .3px;
+}
+
+.developer-signature strong {
+  color: #67e8f9;
+  font-weight: 600;
+}
+
+.signature-icon {
+  color: #a5b4fc;
+}
