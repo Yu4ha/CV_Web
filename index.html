@@ -86,8 +86,8 @@
 <span class="t-line" style="--i:5">  <span class="c-blue">education</span>: <span class="c-green">'Informatics Engineering (Graduated)'</span>,</span>
 <span class="t-line" style="--i:6">  <span class="c-blue">gpa</span>: <span class="c-white">3.67</span>,</span>
 <span class="t-line" style="--i:7">  <span class="c-blue">stack</span>: [<span class="c-green">'TypeScript'</span>, <span class="c-green">'JavaScript'</span>, <span class="c-green">'Rust'</span>, <span class="c-green">'Python'</span>,</span>
-<span class="t-line" style="--i:8">          <span class="c-green">'PostgreSQL'</span>, <span class="c-green">'MySQL'</span>, <span class="c-green">'SQLite'</span>],</span>
-<span class="t-line" style="--i:9">  <span class="c-blue">builds</span>: [<span class="c-green">'web'</span>, <span class="c-green">'iot'</span>, <span class="c-green">'desktop'</span>, <span class="c-green">'mobile'</span>],</span>
+<span class="t-line" style="--i:8">          <span class="c-green">'PostgreSQL'</span>, <span class="c-green">'MySQL'</span>, <span class="c-green">'SQLite'</span>, <span class="c-green">'PHP'</span>],</span>
+<span class="t-line" style="--i:9">  <span class="c-blue">builds</span>: [<span class="c-green">'web'</span>, <span class="c-green">'iot'</span>, <span class="c-green">'desktop'</span>, <span class="c-green">'mobile'</span>, <span class="c-green">'serverless'</span>],</span>
 <span class="t-line" style="--i:10">  <span class="c-blue">openToWork</span>: <span class="c-white">true</span></span>
 <span class="t-line" style="--i:11"><span class="c-mute">}</span></span>
 <span class="t-line" style="--i:12"><span class="c-green">yudha@portfolio</span> <span class="c-blue">~</span> $ <span class="cursor"></span></span></code></pre>
@@ -99,11 +99,12 @@
       <div class="section-head"><h2>Professional Summary</h2></div>
       <p class="summary-text">
         Computer Science graduate (GPA 3.67/4.00) with hands-on experience in full-stack web and IoT development.
-        Built six projects spanning desktop, Linux widget, web, serverless, and embedded/IoT applications using JavaScript,
-        TypeScript, Rust, and PHP, with PostgreSQL and SQLite as data layers, including an AI-assisted school
-        reporting dashboard and a real-time IoT baby-weighing system for community health posts (posyandu).
-        Comfortable owning a project end to end: hardware, backend, and UI. Also solves real-world technical
-        problems through freelance IT support work.
+        Built seven projects spanning web, serverless, desktop, Linux widget, and embedded/IoT applications using
+        JavaScript, TypeScript, Rust, PHP, and QML, with PostgreSQL, SQLite, and Cloudflare D1 as data layers.
+        Highlights include an AI-assisted school reporting dashboard, a real-time IoT baby-weighing system for
+        community health posts (posyandu), and two serverless apps on Cloudflare Workers: an uptime monitor and a
+        repair service tracker. Comfortable owning a project end to end: hardware, backend, and UI. Also solves
+        real-world technical problems through freelance IT support work.
       </p>
     </section>
 
@@ -162,6 +163,12 @@
         <div class="tech-icon-card"><i class="devicon-linux-plain"></i><span>Linux</span></div>
         <div class="tech-icon-card"><i class="devicon-windows8-original colored"></i><span>Windows</span></div>
 
+        <div class="tech-icon-card"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+        <div class="tech-icon-card"><i class="devicon-laravel-original colored"></i><span>Laravel</span></div>
+        <div class="tech-icon-card"><i class="devicon-react-original colored"></i><span>React</span></div>
+        <div class="tech-icon-card"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
+        <div class="tech-icon-card"><i class="fas fa-cloud"></i><span>Cloudflare Workers</span></div>
+        <div class="tech-icon-card"><i class="fas fa-cubes"></i><span>QML</span></div>
         <div class="tech-icon-card skill-card"><i class="fas fa-layer-group"></i><span>Full-Stack Web Dev</span></div>
         <div class="tech-icon-card skill-card"><i class="fas fa-plug"></i><span>REST API</span></div>
         <div class="tech-icon-card skill-card"><i class="fas fa-desktop"></i><span>Desktop App Dev</span></div>
@@ -373,54 +380,82 @@
         </div>
       </article>
 
-  <!-- note progress  -->
-<section class="project-empty">
-  <div class="empty-header">
-    <div>
-      <span class="eyebrow">PROJECT ARCHIVE / 2026</span>
-      <h3>Projects & Works</h3>
-    </div>
-    <span class="archive-status">
-      <span class="status-dot"></span>
-      STILL COMPILING
-    </span>
-  </div>
+  <!-- Project 7 -->
+      <article class="project-card">
+        <figure class="project-media">
+          <div class="win-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="win-title">beresbelom</span>
+          </div>
+          <img src="assets/BeresBelom.png" alt="BeresBelom repair queue with status counters and ticket cards">
+          <figcaption class="project-media-caption">Admin page &ndash; repair queue and status counters</figcaption>
+        </figure>
+        <div class="project-body">
+          <div class="project-head">
+            <h3 class="project-title">🔧 BeresBelom | Repair Service Tracker</h3>
+            <span class="record-date">December 2026</span>
+          </div>
+          <div class="stack-line">
+            <span class="stack-chip lang">TypeScript</span><span class="stack-chip lang">Cloudflare Workers</span><span class="stack-chip db">D1 (SQLite)</span>
+          </div>
+          <ul class="record-list">
+            <li>Serverless app for repair shops to log incoming devices and update repair status</li>
+            <li>Customers scan a QR code to check progress without logging in</li>
+            <li>Search, status filters, and pagination for the repair queue</li>
+            <li>Login attempt limits, CSRF origin checks, prepared statements, HTML escaping, a Content Security Policy, and automated tests</li>
+          </ul>
+          <p><a href="https://beresbelom.yudhdarma04.workers.dev/t/V4GR6N98RP" class="repo-link" target="_blank" rel="noopener noreferrer">Live demo</a></p>
+        </div>
+      </article>
 
-  <div class="terminal">
-    <div class="terminal-top">
-      <div class="terminal-dots">
-        <span></span><span></span><span></span>
-      </div>
-      <span>developer@portfolio:~</span>
-    </div>
+    <!-- note progress  -->
+      <section class="project-empty">
+        <div class="empty-header">
+          <div>
+            <span class="eyebrow">PROJECT ARCHIVE / 2026</span>
+            <h3>Projects & Works</h3>
+          </div>
+          <span class="archive-status">
+            <span class="status-dot"></span>
+            STILL COMPILING
+          </span>
+        </div>
 
-    <div class="terminal-content">
-      <p><span class="prompt">$</span> ls ./projects</p>
-      <p class="terminal-muted">
-        No public projects found... yet.
-      </p>
-      <p class="terminal-message">
-        The good stuff is still in development... maybe. Keep wishing, everynyan! ฅ^•ﻌ•^ฅ
-        <span class="cursor"></span>
-      </p>
-    </div>
-  </div>
+        <div class="terminal">
+          <div class="terminal-top">
+            <div class="terminal-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span>developer@portfolio:~</span>
+          </div>
 
-  <div class="empty-footer">
-    <span>IDEAS: <strong>TOO MANY</strong></span>
-    <span>PUBLIC RELEASES: <strong>COMING SOON™</strong></span>
-  </div>
+          <div class="terminal-content">
+            <p><span class="prompt">$</span> ls ./projects</p>
+            <p class="terminal-muted">
+              No public projects found... yet.
+            </p>
+            <p class="terminal-message">
+              The good stuff is still in development... maybe. Keep wishing, everynyan! ฅ^•ﻌ•^ฅ
+              <span class="cursor"></span>
+            </p>
+          </div>
+        </div>
 
-  <div class="developer-signature">
-    <span class="signature-icon">🕸️</span>
-    <span>
-      Your friendly neighborhood developer,
-      <strong>Yu4ha</strong>!
-      <em>Stay awesome, folks!</em>
-    </span>
-  </div>
-</section>
-<br>
+        <div class="empty-footer">
+          <span>IDEAS: <strong>TOO MANY</strong></span>
+          <span>PUBLIC RELEASES: <strong>COMING SOON™</strong></span>
+        </div>
+
+        <div class="developer-signature">
+          <span class="signature-icon">🕸️</span>
+          <span>
+            Your friendly neighborhood developer,
+            <strong>Yu4ha</strong>!
+            <em>Stay awesome, folks!</em>
+          </span>
+        </div>
+      </section>
+      <br>
 
       <a href="https://github.com/Yu4ha" class="repo-link" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> github.com/Yu4ha
@@ -457,5 +492,6 @@
     </footer>
 
   </main>
+  <script src="i18n.js"></script>
 </body>
 </html>
