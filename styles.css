@@ -1,4 +1,6 @@
 /* Yudha Darmawan — portfolio · Mac OS X Jaguar (Aqua) */
+
+/* ===== Token & dasar ===== */
 :root { color-scheme: light; --stripe: repeating-linear-gradient(#f4f4f4 0 2px, #e9e9e9 2px 4px); --edge:#8d8d8d; --blue:#1560c4; }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 48px; -webkit-text-size-adjust: 100%; }
@@ -8,7 +10,7 @@ a { color: inherit; text-decoration: none; }
 ul { margin: 0; padding: 0; list-style: none; }
 h1, h2, h3, p, figure, pre { margin: 0; }
 
-/* Menu bar */
+/* ===== Menu bar ===== */
 .topbar { position: sticky; top: 0; z-index: 10; background: var(--stripe); border-bottom: 1px solid var(--edge); box-shadow: 0 2px 8px rgba(0,0,0,.3); }
 .topbar-inner { display: flex; align-items: center; gap: 14px; height: 32px; padding: 0 10px; }
 .brand { font-weight: 700; white-space: nowrap; }
@@ -18,7 +20,14 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 .topnav a:is(:hover, :active) { background: linear-gradient(#6aa7f7, #1d62d6); color: #fff; }
 .wrap { max-width: 780px; margin: 0 auto; padding: 16px 12px 40px; }
 
-/* Jendela */
+/* ===== Tombol bahasa EN/ID =====
+   Gaya dasarnya disuntikkan oleh JS setelah CSS ini dimuat,
+   jadi selector diawali .topbar agar spesifisitasnya lebih tinggi. */
+.topbar .lang-switch { margin-left: auto; padding: 1px; gap: 1px; border-color: var(--edge); background: #fff; }
+.topbar .lang-switch button { font-family: inherit; font-size: 10.5px; font-weight: 700; line-height: 18px; min-width: 28px; padding: 0 6px; color: #666; }
+.topbar .lang-switch button[aria-pressed="true"] { background: linear-gradient(#6aa7f7, #1d62d6); color: #fff; }
+
+/* ===== Jendela ===== */
 .hero, .section { position: relative; margin-bottom: 22px; padding: 38px 16px 18px; background: var(--stripe); border: 1px solid #666; border-radius: 9px 9px 4px 4px; box-shadow: 0 14px 32px rgba(0,0,0,.45); animation: open .45s cubic-bezier(.2,.9,.3,1.1) both; }
 .hero::before, .section::before { content: ""; position: absolute; top: 7px; left: 10px; width: 12px; height: 12px; border-radius: 50%; background: #f25a50; box-shadow: 20px 0 #f6bd3b, 40px 0 #5fc454, inset 0 4px 4px rgba(255,255,255,.7); }
 .section-head { position: absolute; inset: 0 0 auto; height: 27px; text-align: center; border-bottom: 1px solid #aaa; }
@@ -33,19 +42,21 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 .hero-tags, .hero-actions, .contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
 .hero-tags li { font-size: 12px; }
 
-/* Tombol gel */
+/* ===== Tombol gel ===== */
 .btn, .contact-row, .repo-link, .chip-list li, .stack-chip { display: inline-flex; align-items: center; gap: 7px; padding: 4px 14px; border: 1px solid var(--edge); border-radius: 99px; background: linear-gradient(#fff 0, #ececec 48%, #d6d6d6 52%, #f6f6f6); box-shadow: 0 1px 3px rgba(0,0,0,.3); font-size: 12.5px; overflow-wrap: anywhere; }
 .btn-primary { border-color: #2a5db0; background: linear-gradient(#d8ecff 0, #7fb8f8 48%, #3f8ef0 52%, #9fd6ff); animation: pulse 1.2s ease-in-out infinite alternate; }
 
-/* Terminal */
+/* ===== Terminal ===== */
 .terminal { margin-top: 16px; text-align: left; background: #fff; border: 1px solid var(--edge); overflow: hidden; }
 .win-bar, .terminal-top { display: flex; justify-content: center; gap: 8px; padding: 2px 8px; font-size: 12px; background: var(--stripe); border-bottom: 1px solid #aaa; }
 .dot, .terminal-dots { display: none; }
 .term-body, .terminal-content { padding: 10px 12px; font: 12px/1.7 Monaco, Menlo, monospace; overflow-x: auto; }
-.c-blue, .prompt { color: #1d47c2; } .c-green { color: #16750f; } .c-mute, .terminal-muted { color: #666; }
+.c-blue, .prompt { color: #1d47c2; }
+.c-green { color: #16750f; }
+.c-mute, .terminal-muted { color: #666; }
 .cursor { display: inline-block; width: 7px; height: 13px; vertical-align: middle; background: #555; animation: blink 1s steps(1) infinite; }
 
-/* Isi */
+/* ===== Isi ===== */
 .section-intro { margin-bottom: 12px; color: #555; }
 .record, .project-card, .project-empty, .gallery-item { margin-bottom: 14px; background: #fff; border: 1px solid #aaa; overflow: hidden; }
 .record, .project-empty { padding: 12px 14px; }
@@ -62,20 +73,84 @@ h1, h2, h3, p, figure, pre { margin: 0; }
 .stack-line, .chip-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .repo-link { margin-top: 10px; }
 
-/* Ikon ala Finder */
+/* ===== Ikon ala Finder ===== */
 .tech-icon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 6px; padding: 14px 6px; background: #fff; border: 1px solid #aaa; }
 .tech-icon-card { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-size: 11.5px; line-height: 1.3; }
 .tech-icon-card i { display: grid; place-items: center; width: 52px; height: 52px; font-size: 27px; border-radius: 12px; background: linear-gradient(#fff, #d9e6f7); box-shadow: 0 3px 6px rgba(0,0,0,.3); transition: transform .2s; }
 .tech-icon-card:is(:hover, :active) i { transform: scale(1.3); }
 @media (min-width: 600px) { .tech-icon-grid { grid-template-columns: repeat(6, 1fr); } }
 
-.gallery { columns: 2 240px; column-gap: 12px; }
-.gallery-item { break-inside: avoid; }
+/* ===== Galeri sertifikat: 1 kolom di HP ===== */
+.gallery { display: grid; gap: 12px; margin-bottom: 14px; }
+.gallery-item { display: flex; flex-direction: column; margin-bottom: 0; }
 .gallery-item img { width: 100%; height: auto; }
 .gallery-item figcaption { padding: 6px 10px; font-size: 12px; }
+
+/* Layar lebar: 2 sertifikat di kiri, EF SET (item ke-3) setinggi keduanya */
+@media (min-width: 520px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-item:nth-child(3) { grid-column: 2; grid-row: 1 / span 2; }
+  .gallery-item:nth-child(3) img { flex: 1 1 0; min-height: 0; object-fit: contain; }
+}
+
+/* ===== Footer ===== */
 .verified-note, .footer { font-size: 12px; color: #444; }
 .footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; color: #fff; }
 
+/* ===== Layout PC (≥900px): sidebar profil di kiri, isi di kanan =====
+   Di bawah 900px (HP/tablet potret) tetap satu kolom. */
+@media (min-width: 900px) {
+  .brand-name { display: inline; }
+  .wrap { position: relative; max-width: 1080px; min-height: 100vh; padding: 16px 12px 40px 340px; }
+
+  /* Versi ringkas agar muat di layar pendek (laptop dengan scaling) */
+  .hero { position: absolute; top: 16px; left: 12px; width: 300px; margin: 0; padding: 36px 14px 14px; }
+  .hero .avatar { width: 72px; height: 72px; margin-bottom: 6px; border-width: 3px; }
+  .hero .hero-name { font-size: 1.45rem; }
+  .hero .hero-role { font-size: 12.5px; }
+  .hero .hero-pitch, .hero .hero-tags, .hero .terminal { display: none; }
+  .hero .hero-actions { flex-wrap: nowrap; margin-top: 10px; }
+  .hero .contacts { flex-direction: column; gap: 5px; margin-top: 10px; }
+  .hero .contact-row { justify-content: flex-start; padding: 2px 10px; font-size: 11px; }
+}
+
+/* Batasi lebar galeri sertifikat di PC */
+@media (min-width: 900px) {
+  .gallery { width: 100%; max-width: 620px; margin-inline: auto; }
+}
+
+/* Sidebar menetap hanya jika tinggi layar cukup */
+@media (min-width: 900px) and (min-height: 500px) {
+  .hero {
+    position: fixed;
+    top: 49px;
+    bottom: 16px;
+    left: max(12px, calc(50% - 528px));
+    display: flex;
+    flex-direction: column;
+    justify-content: safe center;  /* isi di tengah, tidak terpotong jika layar pendek */
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+
+/* ===== Ikon kecil di menu bar (PC saja) ===== */
+@media (min-width: 900px) {
+  .topnav a { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 4px; }
+  .topnav a::before { font: 900 11px/1 "Font Awesome 6 Free"; color: var(--blue); }
+  .topnav a:is(:hover, :active)::before { color: #fff; }
+
+  /* Ikon sesuai urutan menu di HTML */
+  .topnav a:nth-child(1)::before { content: "\f007"; }
+  .topnav a:nth-child(2)::before { content: "\f19d"; }
+  .topnav a:nth-child(3)::before { content: "\f121"; }
+  .topnav a:nth-child(4)::before { content: "\f0eb"; }
+  .topnav a:nth-child(5)::before { content: "\f0b1"; }
+  .topnav a:nth-child(6)::before { content: "\f07b"; }
+  .topnav a:nth-child(7)::before { content: "\f0a3"; }
+}
+
+/* ===== Animasi & aksesibilitas ===== */
 @keyframes open { from { opacity: 0; transform: scale(.85) translateY(30px); } }
 @keyframes pulse { to { filter: brightness(1.15); } }
 @keyframes blink { 50% { opacity: 0; } }
